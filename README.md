@@ -14,7 +14,7 @@
 
 ## 📌 Entire Project Overview and description 
 
-This project uses **Computer Vision**, **Deep Learning**, and **Natural Language Processing** to translate American Sign Language (ASL) hand gestures into readable text and audible speech — in real time.
+This project uses **Computer Vision**, **Deep Learning**, **CNN/LSTM** and **Natural Language Processing** to translate American Sign Language (ASL) hand gestures into readable text and audible speech — in real time.
 
 The system is designed to:
 - Help **deaf and mute individuals** communicate with non-signers
