@@ -34,7 +34,6 @@ from starlette.responses import RedirectResponse
 from uvicorn import run as app_run
 import pandas as pd
 import numpy as np
-
 from AI_signlanguage.utils.main_utils.utils import load_object
 from AI_signlanguage.utils.ml_utils.model.estimator import SignLanguageModel
 from AI_signlanguage.constant.training_pipeline import (
